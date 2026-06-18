@@ -1,5 +1,3 @@
-[![](https://visitcount.itsvg.in/api?id=anilcanipsalali&icon=5&color=0)](https://visitcount.itsvg.in)
-
 ## 💫 About Me: 
 I am a graduate of Software Engineering from Üsküdar University. Additionally, I pursued a minor in Computer Engineering. I am developer with a strong passion for the world of software development. Over the years, I have gained extensive experience in this field and have been involved in various projects. I am constantly striving to enhance my skills in backend and frontend development to embrace new technologies with an open mind.
 
@@ -13,9 +11,3 @@ I am a graduate of Software Engineering from Üsküdar University. Additionally,
 ![](https://github-readme-stats.vercel.app/api?username=anilcanipsalali&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=anilcanipsalali&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=anilcanipsalali&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-### 🏆 GitHub Trophies:
-![](https://github-profile-trophy.vercel.app/?username=anilcanipsalali&theme=onedark&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repositories:
-![](https://github-contributor-stats.vercel.app/api?username=anilcanipsalali&limit=5&theme=dark&combine_all_yearly_contributions=true)
