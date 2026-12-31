@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-labelledby="t d">
+<title id="t">Anılcan İpsalalı</title>
+<desc id="d">Terminal window: Software Engineer at QNB Sigorta, Istanbul. Java, Spring, React, TypeScript. anilcan.dev</desc>
+<style>
+text{font:16px Hack,ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;fill:#2E3440;white-space:pre}
+.u{fill:#3F628F}.a{fill:#2B6A78}.h{fill:#4A6B32}.b{font-weight:700}.n{font-size:22px;font-weight:700}
+.c{fill:#4A6B32;animation:k 1.2s steps(1) infinite}
+@keyframes k{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.c{animation:none}}
+</style>
+<rect x="1" y="1" width="798" height="358" rx="8" fill="#ECEFF4" stroke="#5E81AC" stroke-width="2"/>
+<text x="32" y="40"><tspan class="u">guest</tspan><tspan class="a">@</tspan><tspan class="h">anilcandev</tspan><tspan class="a">:$ ~</tspan> sumfetch</text>
+<path fill="#2E3440" fill-opacity=".88" shape-rendering="crispEdges" d="M120 69.5h8v7.5h-8zM128 62h112v15h-112zM240 69.5h8v7.5h-8zM96 84.5h8v7.5h-8zM104 77h16v15h-16zM120 77h8v7.5h-8zM136 84.5h8v7.5h-8zM144 77h16v15h-16zM160 77h8v7.5h-8zM168 77h24v15h-24zM192 77h8v7.5h-8zM200 77h16v15h-16zM216 84.5h8v7.5h-8zM232 77h16v7.5h-16zM248 77h16v15h-16zM264 84.5h8v7.5h-8zM80 92h16v15h-16zM96 92h8v7.5h-8zM120 99.5h8v7.5h-8zM128 92h8v15h-8zM136 92h8v7.5h-8zM172 92h4v15h-4zM176 92h16v15h-16zM208 92h8v7.5h-8zM216 92h16v15h-16zM264 92h16v15h-16zM280 99.5h8v7.5h-8zM64 114.5h8v7.5h-8zM72 107h224v15h-224zM56 122h16v15h-16zM112 122h24v15h-24zM172 122h4v15h-4zM176 122h16v15h-16zM228 122h4v15h-4zM232 122h16v15h-16zM288 122h16v15h-16zM40 137h8v15h-8zM48 137h272v7.5h-272zM320 137h8v15h-8zM40 152h8v15h-8zM320 152h8v15h-8zM40 167h8v15h-8zM320 167h8v15h-8zM40 182h8v15h-8zM320 182h8v15h-8zM40 197h8v15h-8zM48 204.5h272v7.5h-272zM320 197h8v15h-8zM56 212h16v15h-16zM124 212h4v15h-4zM128 212h16v15h-16zM176 212h16v15h-16zM228 212h4v15h-4zM232 212h16v15h-16zM288 212h16v15h-16zM64 227h232v15h-232zM80 242h24v15h-24zM132 242h4v15h-4zM136 242h16v15h-16zM176 242h16v15h-16zM216 242h24v15h-24zM264 242h16v15h-16zM280 242h8v7.5h-8zM96 257h8v7.5h-8zM104 257h16v15h-16zM120 264.5h16v7.5h-16zM144 257h8v7.5h-8zM152 257h16v15h-16zM168 264.5h8v7.5h-8zM176 257h16v15h-16zM192 264.5h8v7.5h-8zM200 257h24v15h-24zM224 264.5h16v7.5h-16zM240 257h16v15h-16zM256 257h8v7.5h-8zM128 272h8v7.5h-8zM136 272h88v15h-88zM224 272h16v7.5h-16z"/>
+<text x="180" y="179" text-anchor="middle" class="b" textLength="200">&gt; ANILCANDEV</text>
+<text x="384" y="122" class="n">Anılcan İpsalalı</text>
+<path d="M384 142H768" stroke="#B4BDCC" stroke-width="2"/>
+<text x="384" y="176" class="h b">Role</text><text x="452" y="176">Software Engineer @ QNB Sigorta</text><text x="384" y="204" class="h b">Base</text><text x="452" y="204">Istanbul, Türkiye</text><text x="384" y="232" class="h b">Stack</text><text x="452" y="232">Java · Spring · React · TypeScript</text><text x="384" y="260" class="h b">Web</text><text x="452" y="260">anilcan.dev</text>
+<text x="32" y="336"><tspan class="u">guest</tspan><tspan class="a">@</tspan><tspan class="h">anilcandev</tspan><tspan class="a">:$ ~</tspan></text>
+<rect class="c" x="232" y="322" width="9" height="18"/>
+</svg>
